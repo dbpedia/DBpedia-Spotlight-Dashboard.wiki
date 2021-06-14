@@ -11,6 +11,13 @@
  - Get model raw data for Spanish and English -> Done
  - Visualize DBpedia types for Spanish and English -> Done (**problem**: some hierarchy types are missing in the instance_types file) 
  - Validation of DBpedia links (entities) -> In progress (**problem**: IP address blocked for 1 day due to excessive requests) (**new idea**: get ALL DBpedia distinct resources doing SPARQL queries and store results in local file, then look for valid URLs comparing that **generated file URLs** and **instance_types URLs** using UNIX commands)
+![Blocked IP](https://raw.github.com/dbpedia/DBpedia-Spotlight-Dashboard/main/images/dbpedia_ban.png)
+
+**[14/06/2021]**: Some progress:
+ - Validation of DBpedia links (entities) -> In progress (solving problem)
+ - Review of the code generated so far -> Done
+ - Dashboard draft using [Dash](https://dash.plotly.com/) -> Done
+ ![Dashboard draft](https://raw.github.com/dbpedia/DBpedia-Spotlight-Dashboard/main/images/dashboard_draft.png)
 
  
 
