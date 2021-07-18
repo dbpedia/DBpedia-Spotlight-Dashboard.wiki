@@ -170,11 +170,11 @@ This is how the dashboard is at the moment, waiting for feedback from the mentor
 
 - `Instance types`,` uriCounts`, `pairCounts`,` tokenCounts` and `sfAndTotalCounts` sub-tabs have been added within the `Spanish` and `English` tabs to be able to view the information of interest in parts.
 
-! [Subtabs] (https://raw.github.com/dbpedia/DBpedia-Spotlight-Dashboard/main/images/subtabs.png)
+![Subtabs](https://raw.github.com/dbpedia/DBpedia-Spotlight-Dashboard/main/images/subtabs.png)
 
 - The `Comparison` tab has been made, where the different versions can be compared and the variation of entities and types between them can be appreciated.
 
-! [Comparison 1] (https://raw.github.com/dbpedia/DBpedia-Spotlight-Dashboard/main/images/comp1.png)
+![Comparison 1](https://raw.github.com/dbpedia/DBpedia-Spotlight-Dashboard/main/images/comp1.png)
 
-! [Comparison 2] (https://raw.github.com/dbpedia/DBpedia-Spotlight-Dashboard/main/images/comp2.png)
+![Comparison 2](https://raw.github.com/dbpedia/DBpedia-Spotlight-Dashboard/main/images/comp2.png)
             
